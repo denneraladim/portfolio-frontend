@@ -2,7 +2,7 @@
 
 Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade.
 
-🔗 Projeto online: https://portfolio-eight-mu-15.vercel.app/
+🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
 ## Tecnologias
 
