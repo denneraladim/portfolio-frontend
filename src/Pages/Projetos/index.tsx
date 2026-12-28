@@ -1,5 +1,5 @@
 import Card from "../../Components/Card";
-import styles from './Projetos.module.css'
+import styles from './Projetos.module.scss'
 import projetos from "../../data/projetos";
 
 function Projetos() {

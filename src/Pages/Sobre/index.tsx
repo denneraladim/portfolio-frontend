@@ -1,5 +1,5 @@
 import { FaCss3, FaHtml5, FaJs, FaReact } from 'react-icons/fa';
-import styles from './Sobre.module.css'
+import styles from './Sobre.module.scss'
 import Foto from './images/denner.png'
 import { SiTypescript } from 'react-icons/si';
 

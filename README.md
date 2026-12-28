@@ -1,6 +1,6 @@
 # Portfolio  (REACT)
 
-Essa aplicação foi desenvolvida com Dados Reais utilizando React, TypeScript, CSS, React Router Dom  e Responsividade.
+Essa aplicação foi desenvolvida com Dados Reais utilizando React, TypeScript, SCSS (Sass), React Router Dom  e Responsividade.
 
 # Como rodar este projeto?
 
@@ -56,7 +56,7 @@ Essa aplicação foi desenvolvida com Dados Reais utilizando React, TypeScript, 
 # Funcionalidades:
 
 1. Criar as Pastas Componentes e Pages
-2. Criado as variáveis das cores no arquivo index.css
+2. Criado as variáveis das cores no arquivo src/styles/_colors.scss
 3. Criar os seguintes componentes: Header, Footer e Container
 4. Criar as estilização dos componentes
 5. Criado a página Home

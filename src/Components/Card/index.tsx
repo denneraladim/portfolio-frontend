@@ -1,5 +1,5 @@
 import type { Projeto } from '../../data/projetos'
-import styles from './Card.module.css'
+import styles from './Card.module.scss'
 
 
 type CardProps = Omit<Projeto, 'id'>;

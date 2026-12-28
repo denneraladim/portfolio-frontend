@@ -1,4 +1,4 @@
-import styles from './Contatos.module.css'
+import styles from './Contatos.module.scss'
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 
