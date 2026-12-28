@@ -1,10 +1,10 @@
 # Portfolio  (REACT)
 
-Essa aplicação foi desenvolvida com Dados Reais utilizando React, JavaScript, CSS, React Router Dom  e Responsividade.
+Essa aplicação foi desenvolvida com Dados Reais utilizando React, TypeScript, CSS, React Router Dom  e Responsividade.
 
 # Como rodar este projeto?
 
-      git clone Portfolio
+      git clone https://github.com/denneraladim/portfolio-frontend.git
 
  ## Criação do projeto
 
@@ -12,9 +12,13 @@ Essa aplicação foi desenvolvida com Dados Reais utilizando React, JavaScript, 
 
  ## Acesse a pasta do seu projeto no seu terminal
 
-    cd Portfolio
+    cd portfolio-frontend
 
-  ## Execute a aplicação
+  ## Instale as dependências
+
+    npm install
+
+ ## Execute a aplicação
 
      npm run dev  
 
@@ -60,7 +64,7 @@ Essa aplicação foi desenvolvida com Dados Reais utilizando React, JavaScript, 
 7. Criar as Páginas Home, Sobre, Projetos, Contatos e Page404
 8. Instalar o React Router Dom
 8. Criar as Rotas das Páginas 
-9. Criar um arquivo routes.jsx
+9. Criar um arquivo routes.tsx
 10. Criar as rotas
 11. Substituir a ancora do componente Header por Link do React Router Dom
 12. Utilização da props children dentro do componente container
@@ -77,7 +81,7 @@ Essa aplicação foi desenvolvida com Dados Reais utilizando React, JavaScript, 
 23. Criar o controle com o UseState   
 24. Criar uma função de alternância (Toggle)
 25. Criar a condição ternário
-26. Crie um arquivo src/data/projetos.js para armazenar os dados
+26. Crie um arquivo src/data/projetos.ts para armazenar os dados
 27. Criar o Card Dinâmico
 
 ## Licença
