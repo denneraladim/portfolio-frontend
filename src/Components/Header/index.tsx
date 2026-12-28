@@ -12,8 +12,9 @@ const toggleMenu = () => {
 
     return (
         <header className={styles.header}>
-            <Link to='/'>
-              <span>dennerAladim.dev</span>
+            <Link to='/' className={styles.logo}>
+              <span className={styles.nome}>Denner Aladim</span>
+              <span className={styles.cargo}>Desenvolvedor Front End</span>
             </Link>
            
             <nav 

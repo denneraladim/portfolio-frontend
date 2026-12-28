@@ -1,5 +1,6 @@
 @use '../../styles/colors';
 
+// Base: celular
 .header {
     width: 100%;
     height: 50px;
@@ -12,62 +13,83 @@
     position: fixed;
     top: 0;
 
-    span {
-        font-size: 24px;
-        font-weight: bold;
-    }
-
     a {
         text-decoration: none;
         color: colors.$white;
-        padding-right: 24px;
-        font-size: 18px;
-    }
-
-    a:hover {
-        color: colors.$red;
     }
 }
 
-/* Menu Sandwich */
-@media(max-width: 768px){
+.logo {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
 
-        .menuButton {
-            width: 30px;
-            height: 30px;
-            position: absolute;
-            right: 20px;
-            cursor: pointer;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: space-evenly;
-        }
-        
-        .linha {
-            display: block;
-            width: 100%;
-            height: 2px;
-            background-color: white;
-        }
+.nome {
+    font-size: 20px;
+}
 
-        .menuSandwich {
-            display: none;
-        }
+// ".header .cargo" para ganhar da cor branca dos links
+.header .cargo {
+    font-size: 12px;
+    color: colors.$red;
+}
 
-        .show {
-            display: flex;
-            width: 50%;
-            height: auto;
-            position: absolute;
-            top: 50px;
-            right: 0;
-            background-color: colors.$colorPrimary;
-            flex-direction: column;
-            padding: 20px;
-            gap: 16px;
-            
+.menuButton {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.linha {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: white;
+}
+
+.menuSandwich {
+    display: none;
+    width: 50%;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+    background-color: colors.$colorPrimary;
+
+    a {
+        font-size: 18px;
+
+        &:hover {
+            color: colors.$red;
         }
-        
-    
+    }
+}
+
+.show {
+    display: flex;
+}
+
+// Telas maiores: menu em linha, sem o botão
+@media (min-width: 769px) {
+    .menuButton {
+        display: none;
+    }
+
+    .menuSandwich {
+        display: flex;
+        width: auto;
+        position: static;
+        flex-direction: row;
+        padding: 0;
+        gap: 36px;
+    }
 }
