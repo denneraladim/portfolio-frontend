@@ -6,11 +6,11 @@ function Home() {
             <section className={styles.home}>
                 <div className={styles.apresentacao}>
                     <p>
-                        Olá! Transformo<br />
-                        <span>ideias em sites.</span>
+                        Olá! Crio<br />
+                        <span>aplicações web completas.</span>
                     </p>
                     <Link to='/sobre' className={`${styles.btn} ${styles.btn_red}`}>
-                        Saiba mais
+                        Sobre mim
                     </Link>
                 </div>
                 <figure>
