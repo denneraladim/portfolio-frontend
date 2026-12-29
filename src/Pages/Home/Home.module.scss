@@ -18,8 +18,11 @@
     }
 
     p {
-        font-size: 32px;
+        font-size: 28px;
         font-weight: bold;
+        line-height: 1.15;
+        // a Fira Code é monoespaçada: o espaço entre palavras tem a largura de uma letra
+        word-spacing: -0.25em;
         margin-bottom: 16px;
     }
 
@@ -59,7 +62,7 @@
         }
 
         p {
-            font-size: 48px;
+            font-size: 40px;
         }
     }
 }
