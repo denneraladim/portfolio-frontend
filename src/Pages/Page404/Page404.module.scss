@@ -1,5 +1,6 @@
 @use '../../styles/colors';
 
+// Base: celular
 .page404 {
     width: 100%;
     height: 85vh;
@@ -23,21 +24,20 @@
 }
 
 .texto_grande, .texto_vermelho {
-    font-size: 300px;
     color: colors.$red;
     font-weight: bold;
+}
+
+.texto_grande {
+    font-size: 150px;
 }
 
 .texto_vermelho {
     font-size: 16px;
 }
 
-@media(max-width: 768px) {
+@media (min-width: 769px) {
     .texto_grande {
-        font-size: 150px;
-    }
-
-    .texto_vermelho {
-        font-size: 16px;
+        font-size: 300px;
     }
 }

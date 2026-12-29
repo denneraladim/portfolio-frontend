@@ -96,7 +96,7 @@ As cores ficam em [src/styles/_colors.scss](src/styles/_colors.scss). Para usar 
 
 O layout usa media queries para se adaptar a celulares e telas maiores.
 
-O Header, o Footer e as páginas Home, Sobre e Projetos seguem o **mobile first**: o estilo base é o do celular e `@media (min-width)` ajusta as telas maiores. As páginas Contatos e 404 ainda partem do computador, com `@media (max-width)`.
+O Header, o Footer e as páginas Home, Sobre, Projetos e 404 seguem o **mobile first**: o estilo base é o do celular e `@media (min-width)` ajusta as telas maiores. A página Contatos ainda parte do computador, com `@media (max-width)`.
 
 ## Licença
 
