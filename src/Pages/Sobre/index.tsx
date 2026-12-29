@@ -1,7 +1,7 @@
 import { FaCss3, FaHtml5, FaJs, FaReact } from 'react-icons/fa';
 import styles from './Sobre.module.scss'
 import Foto from './images/denner.png'
-import { SiTypescript } from 'react-icons/si';
+import { SiExpress, SiNodedotjs, SiPostgresql, SiPrisma, SiTypescript } from 'react-icons/si';
 
 
 function Sobre(){
@@ -20,12 +20,20 @@ function Sobre(){
            </div>
            <div className={styles.techs}>
                 <h3>Techs</h3>
+                 <h4>Front-end</h4>
                  <div className={styles.icones}>
-                    <FaHtml5 className={styles.icone}/>
-                    <FaCss3 className={styles.icone}/>
-                    <FaJs className={styles.icone}/>
-                    <SiTypescript className={styles.icone} />
-                    <FaReact className={styles.icone}/>
+                    <FaHtml5 className={styles.icone} title="HTML"/>
+                    <FaCss3 className={styles.icone} title="CSS"/>
+                    <FaJs className={styles.icone} title="JavaScript"/>
+                    <SiTypescript className={styles.icone} title="TypeScript"/>
+                    <FaReact className={styles.icone} title="React"/>
+                 </div>
+                 <h4>Back-end</h4>
+                 <div className={styles.icones}>
+                    <SiNodedotjs className={styles.icone} title="Node.js"/>
+                    <SiExpress className={styles.icone} title="Express"/>
+                    <SiPostgresql className={styles.icone} title="PostgreSQL"/>
+                    <SiPrisma className={styles.icone} title="Prisma"/>
                  </div>
            </div>
         </section>
