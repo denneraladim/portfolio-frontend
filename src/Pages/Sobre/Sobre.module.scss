@@ -30,6 +30,11 @@
     }
 }
 
+// linhas muito longas cansam a leitura no computador
+.textos {
+    max-width: 600px;
+}
+
 .textos h2, p {
     margin-bottom: 16px;
 }

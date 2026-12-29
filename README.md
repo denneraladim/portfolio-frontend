@@ -21,7 +21,7 @@ A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google
 ## Funcionalidades
 
 - **Home**: apresentação, com os botões "Ver projetos" e "Sobre mim"
-- **Sobre**: foto, texto de apresentação e as tecnologias, com ícone e nome, divididas em grupos de front-end (HTML, CSS, JavaScript, TypeScript e React), de back-end (Node.js e Express), de banco de dados (PostgreSQL, Prisma e Neon) e de hospedagem (Render e Vercel)
+- **Sobre**: foto, texto de apresentação e as tecnologias, com ícone e nome, divididas em grupos de front-end (HTML, CSS, Sass, JavaScript, TypeScript e React), de back-end (Node.js e Express) e de banco de dados e ORM (PostgreSQL e Prisma)
 - **Projetos**: um card para cada projeto, com título, descrição e os botões "Codigo" e "Ver Projeto", que abrem em uma nova aba
 - **Contatos**: links para o GitHub e o LinkedIn
 - **Página 404** para endereços inexistentes
