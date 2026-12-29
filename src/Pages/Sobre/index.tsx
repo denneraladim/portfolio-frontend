@@ -12,7 +12,7 @@ function Sobre(){
              <div className={styles.textos}>
                 <h2>Sobre</h2>
                 <p>Sou <span>Denner Aladim</span><br/>
-                <strong>Desenvolvedor Front End</strong></p>
+                <strong>Desenvolvedor Full-Stack</strong></p>
                 <p>Trabalho com Desenvolvimento Web.</p>
                 <p>Busco oportunidades para iniciar minha carreira e contribuir de forma significativa para projetos inovadores.</p>
                 <p>Embora eu ainda não tenha experiência profissional na área, estou determinado a aprender e crescer em um ambiente colaborativo.</p>
