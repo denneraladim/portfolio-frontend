@@ -9,9 +9,14 @@ function Home() {
                         Olá! Crio<br />
                         <span>aplicações web.</span>
                     </p>
-                    <Link to='/sobre' className={`${styles.btn} ${styles.btn_red}`}>
-                        Sobre mim
-                    </Link>
+                    <div className={styles.botoes}>
+                        <Link to='/projetos' className={`${styles.btn} ${styles.btn_red}`}>
+                            Ver projetos
+                        </Link>
+                        <Link to='/sobre' className={`${styles.btn} ${styles.btn_outline}`}>
+                            Sobre mim
+                        </Link>
+                    </div>
                 </div>
                 <figure>
                     <img src="/developer_blue.svg" alt="Imagem da Home" />

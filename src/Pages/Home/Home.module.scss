@@ -31,6 +31,12 @@
     }
 }
 
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
 .btn {
     width: 200px;
     height: 44px;
@@ -55,7 +61,22 @@
     }
 }
 
+// botão secundário: só contorno, para não competir com o principal
+.btn_outline {
+    border: 2px solid colors.$colorPrimary;
+    color: colors.$colorPrimary;
+
+    &:hover {
+        background-color: colors.$colorPrimary;
+        color: colors.$white;
+    }
+}
+
 @media (min-width: 469px) {
+    .botoes {
+        flex-direction: row;
+    }
+
     .home {
         img {
             width: 380px;
