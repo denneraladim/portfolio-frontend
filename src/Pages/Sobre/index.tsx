@@ -1,7 +1,8 @@
 import { FaCss3, FaHtml5, FaJs, FaReact } from 'react-icons/fa';
+import { FaSass } from "react-icons/fa6";   
 import styles from './Sobre.module.scss'
 import Foto from './images/denner.png'
-import { SiExpress, SiNeon, SiNodedotjs, SiPostgresql, SiPrisma, SiRender, SiTypescript, SiVercel } from 'react-icons/si';
+import { SiExpress, SiNodedotjs, SiPostgresql, SiPrisma, SiTypescript } from 'react-icons/si';
 
 import { Fragment } from 'react';
 
@@ -11,6 +12,7 @@ const grupos = [
         techs: [
             { nome: 'HTML', Icone: FaHtml5 },
             { nome: 'CSS', Icone: FaCss3 },
+             { nome: 'Sass', Icone: FaSass },
             { nome: 'JavaScript', Icone: FaJs },
             { nome: 'TypeScript', Icone: SiTypescript },
             { nome: 'React', Icone: FaReact },
@@ -24,20 +26,12 @@ const grupos = [
         ],
     },
     {
-        titulo: 'Banco de dados',
+        titulo: 'Banco de dados e ORM',
         techs: [
             { nome: 'PostgreSQL', Icone: SiPostgresql },
-            { nome: 'Prisma', Icone: SiPrisma },
-            { nome: 'Neon', Icone: SiNeon },
+            { nome: 'Prisma', Icone: SiPrisma }
         ],
-    },
-    {
-        titulo: 'Hospedagem',
-        techs: [
-            { nome: 'Render', Icone: SiRender },
-            { nome: 'Vercel', Icone: SiVercel },
-        ],
-    },
+    }
 ];
 
 function Sobre(){
@@ -49,9 +43,9 @@ function Sobre(){
                 <h2>Sobre</h2>
                 <p>Sou <span>Denner Aladim</span><br/>
                 <strong>Desenvolvedor Full-Stack</strong></p>
-                <p>Trabalho com Desenvolvimento Web.</p>
-                <p>Busco oportunidades para iniciar minha carreira e contribuir de forma significativa para projetos inovadores.</p>
-                <p>Embora eu ainda não tenha experiência profissional na área, estou determinado a aprender e crescer em um ambiente colaborativo.</p>
+                <p>Focado em aplicações web com TypeScript, React, Node.js e PostgreSQL.</p>
+                <p>Gosto de transformar requisitos em interfaces responsivas, APIs seguras e bancos bem modelados — do protótipo ao deploy.</p>
+                <p>Busco minha primeira oportunidade profissional para evoluir em código, arquitetura e trabalho em equipe.</p>
              </div>
            </div>
            <div className={styles.techs}>
