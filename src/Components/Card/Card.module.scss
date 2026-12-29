@@ -2,59 +2,91 @@
 
 .card {
     width: 100%;
-    max-width: 300px;
-    min-height: 300px;
-    background-color: colors.$softWhite;
-    color: colors.$gray;
-    border-radius: 8px;
-    box-shadow: 5px 5px 10px #22222270;
-    padding: 20px;
+    max-width: 400px;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
+    background-color: colors.$softWhite;
+    border: 1px solid rgba(colors.$colorPrimary, 0.12);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(colors.$colorPrimary, 0.12);
+}
+
+.imagem {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+}
+
+// aparece enquanto o projeto não tem uma captura de tela
+.semImagem {
+    display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: colors.$white;
+    background: linear-gradient(135deg, colors.$colorPrimary, colors.$tertiary);
+}
+
+.conteudo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
 
     h3 {
         color: colors.$colorPrimary;
     }
 
     p {
-        color: #555;
-        margin-top: 20px;
-
+        flex: 1;
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.5;
+        color: colors.$gray;
     }
 }
 
-.card_footer {
-    width: 100%;
+.botoes {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
-.card_icones {
-    display: flex;
-    gap: 10px;
-    color: colors.$red;
-    font-size: 24px;
-}
-
-.card_botao {
-    width: 80px;
-    height: 80px;
-    border: 0;
-    border-radius: 8px;
-    font-size: 20px;
-    cursor: pointer;
+.botao {
+    flex: 1 1 120px;
+    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: colors.$secondary;
+    gap: 8px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botaoProjeto {
+    flex-basis: 100%;
+    background-color: colors.$red;
     color: colors.$white;
-    
 
     &:hover {
-        color: colors.$red;
-        transition: all 0.5s;
+        background-color: colors.$colorPrimary;
+    }
+}
+
+.botaoCodigo {
+    border-color: colors.$colorPrimary;
+    color: colors.$colorPrimary;
+
+    &:hover {
+        background-color: colors.$colorPrimary;
+        color: colors.$white;
     }
 }

@@ -22,7 +22,7 @@ A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google
 
 - **Home**: apresentação, com os botões "Ver projetos" e "Sobre mim"
 - **Sobre**: foto, texto de apresentação e as tecnologias, com ícone e nome, divididas em grupos de front-end (HTML, CSS, Sass, JavaScript, TypeScript e React), de back-end (Node.js e Express) e de banco de dados e ORM (PostgreSQL e Prisma)
-- **Projetos**: um card para cada projeto, com título, descrição e os botões "Codigo" e "Ver Projeto", que abrem em uma nova aba
+- **Projetos**: um card para cada projeto, com imagem, título, descrição e os botões "Ver projeto" e de código no GitHub (front-end e, quando houver, back-end), que abrem em uma nova aba
 - **Contatos**: links para o GitHub e o LinkedIn
 - **Página 404** para endereços inexistentes
 - **Menu sanduíche** em telas menores, com o estado controlado por `useState`

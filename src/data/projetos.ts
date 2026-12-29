@@ -4,30 +4,20 @@ export interface Projeto {
     titulo: string;
     descricao: string;
     url: string;
-    url_github: string;
+    url_github: string; // código do front-end
+    url_github_backend?: string; // só para projetos com back-end
+    imagem?: string; // arquivo em public/, ex.: /projetos/agencia-turismo.png
 }
 
 const projetos: Projeto[] = [
     {
         id: 1,
-        titulo: "Calculadora",
-        descricao: "Calculadora Web é um projeto simples desenvolvido com HTML, CSS e JavaScript para realizar operações matemáticas básicas.",
-        url: "https://calculadora-woad-eight.vercel.app/",
-        url_github: "https://github.com/denneraladim/Calculadora"
-    },
-    {
-        id: 2,
-        titulo: "Formulário",
-        descricao: "Este Projeto foi desenvolvido por dados ficticios e utilizando React, TypeScript, CSS.",
-        url: "https://formulario-swart-rho.vercel.app/",
-        url_github: "https://github.com/denneraladim/Formulario"
-    },
-    {
-        id: 3,
-        titulo: "BuscadorCep",
-        descricao: "Este Projeto foi desenvolvido para consultar Cep e Utilizando React, Styled-components,TypeScript, Requisição HTTP e Axios",
-        url: "https://buscador-cep-five.vercel.app/", 
-        url_github: "https://github.com/denneraladim/BuscadorCep"
+        titulo: "Agência Turismo",
+        descricao: "Sistema full-stack de uma agência de turismo fictícia: destinos, pedidos de orçamento, login e área administrativa. Feito com React, TypeScript, Sass, Node.js, Express, Prisma e PostgreSQL(Neon).",
+        url: "https://agencia-turismo-frontend.vercel.app/",
+        url_github: "https://github.com/denneraladim/agencia-turismo-frontend",
+        url_github_backend: "https://github.com/denneraladim/agencia-turismo-api",
+        imagem: "/projetos/agencia-turismo.png"
     }
 ];
 
