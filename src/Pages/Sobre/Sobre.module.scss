@@ -54,11 +54,20 @@
     justify-content: center;
     flex-wrap: wrap;
     gap: 12px;
+    list-style: none;
+}
+
+.tech {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    min-width: 72px;
+    font-size: 12px;
 }
 
 .icone {
-    font-size: 60px;
-    height: 40px;
+    font-size: 40px;
     color: colors.$secondary;
 }
 
@@ -71,8 +80,12 @@
         gap: 24px;
     }
 
+    .tech {
+        font-size: 14px;
+    }
+
     .icone {
-        height: 60px;
+        font-size: 60px;
     }
 }
 

@@ -3,6 +3,42 @@ import styles from './Sobre.module.scss'
 import Foto from './images/denner.png'
 import { SiExpress, SiNeon, SiNodedotjs, SiPostgresql, SiPrisma, SiRender, SiTypescript, SiVercel } from 'react-icons/si';
 
+import { Fragment } from 'react';
+
+const grupos = [
+    {
+        titulo: 'Front-end',
+        techs: [
+            { nome: 'HTML', Icone: FaHtml5 },
+            { nome: 'CSS', Icone: FaCss3 },
+            { nome: 'JavaScript', Icone: FaJs },
+            { nome: 'TypeScript', Icone: SiTypescript },
+            { nome: 'React', Icone: FaReact },
+        ],
+    },
+    {
+        titulo: 'Back-end',
+        techs: [
+            { nome: 'Node.js', Icone: SiNodedotjs },
+            { nome: 'Express', Icone: SiExpress },
+        ],
+    },
+    {
+        titulo: 'Banco de dados',
+        techs: [
+            { nome: 'PostgreSQL', Icone: SiPostgresql },
+            { nome: 'Prisma', Icone: SiPrisma },
+            { nome: 'Neon', Icone: SiNeon },
+        ],
+    },
+    {
+        titulo: 'Hospedagem',
+        techs: [
+            { nome: 'Render', Icone: SiRender },
+            { nome: 'Vercel', Icone: SiVercel },
+        ],
+    },
+];
 
 function Sobre(){
     return (
@@ -20,27 +56,19 @@ function Sobre(){
            </div>
            <div className={styles.techs}>
                 <h3>Techs</h3>
-                 <h4>Front-end</h4>
-                 <div className={styles.icones}>
-                    <FaHtml5 className={styles.icone} title="HTML"/>
-                    <FaCss3 className={styles.icone} title="CSS"/>
-                    <FaJs className={styles.icone} title="JavaScript"/>
-                    <SiTypescript className={styles.icone} title="TypeScript"/>
-                    <FaReact className={styles.icone} title="React"/>
-                 </div>
-                 <h4>Back-end</h4>
-                 <div className={styles.icones}>
-                    <SiNodedotjs className={styles.icone} title="Node.js"/>
-                    <SiExpress className={styles.icone} title="Express"/>
-                    <SiPostgresql className={styles.icone} title="PostgreSQL"/>
-                    <SiPrisma className={styles.icone} title="Prisma"/>
-                    <SiNeon className={styles.icone} title="Neon"/>
-                 </div>
-                 <h4>Hospedagem</h4>
-                 <div className={styles.icones}>
-                    <SiRender className={styles.icone} title="Render"/>
-                    <SiVercel className={styles.icone} title="Vercel"/>
-                 </div>
+                {grupos.map((grupo) => (
+                    <Fragment key={grupo.titulo}>
+                        <h4>{grupo.titulo}</h4>
+                        <ul className={styles.icones}>
+                            {grupo.techs.map(({ nome, Icone }) => (
+                                <li key={nome} className={styles.tech}>
+                                    <Icone className={styles.icone} aria-hidden="true"/>
+                                    {nome}
+                                </li>
+                            ))}
+                        </ul>
+                    </Fragment>
+                ))}
            </div>
         </section>
     )
