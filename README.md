@@ -21,11 +21,12 @@ A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google
 ## Funcionalidades
 
 - **Home**: apresentação, com o botão "Saiba mais" para a página Sobre
-- **Sobre**: foto, texto de apresentação e ícones das tecnologias de front-end (HTML, CSS, JavaScript, TypeScript e React), de back-end (Node.js e Express), de banco de dados (PostgreSQL, Prisma e Neon) e de hospedagem (Render e Vercel)
+- **Sobre**: foto, texto de apresentação e as tecnologias, com ícone e nome, divididas em grupos de front-end (HTML, CSS, JavaScript, TypeScript e React), de back-end (Node.js e Express), de banco de dados (PostgreSQL, Prisma e Neon) e de hospedagem (Render e Vercel)
 - **Projetos**: um card para cada projeto, com título, descrição e os botões "Codigo" e "Ver Projeto", que abrem em uma nova aba
 - **Contatos**: links para o GitHub e o LinkedIn
 - **Página 404** para endereços inexistentes
 - **Menu sanduíche** em telas menores, com o estado controlado por `useState`
+- **Rodapé** com o ano atualizado automaticamente
 
 ## Rotas
 
@@ -94,6 +95,8 @@ As cores ficam em [src/styles/_colors.scss](src/styles/_colors.scss). Para usar 
 ## Responsividade
 
 O layout usa media queries para se adaptar a celulares e telas maiores.
+
+O Header, o Footer e as páginas Home, Sobre e Projetos seguem o **mobile first**: o estilo base é o do celular e `@media (min-width)` ajusta as telas maiores. As páginas Contatos e 404 ainda partem do computador, com `@media (max-width)`.
 
 ## Licença
 
