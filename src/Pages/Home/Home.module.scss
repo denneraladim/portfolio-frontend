@@ -18,8 +18,7 @@
     }
 
     p {
-        // encolhe em telas estreitas para "aplicações web completas." caber em uma linha
-        font-size: min(28px, 6.4vw);
+        font-size: 28px;
         font-weight: bold;
         line-height: 1.15;
         // a Fira Code é monoespaçada: o espaço entre palavras tem a largura de uma letra
@@ -63,7 +62,7 @@
         }
 
         p {
-            font-size: min(40px, 6.4vw);
+            font-size: 40px;
         }
     }
 }
@@ -75,15 +74,6 @@
 
         img {
             width: min(470px, 40vw);
-        }
-
-        p {
-            font-size: min(40px, 4vw);
-        }
-
-        // lado a lado, quem encolhe é a imagem, não a frase
-        span {
-            white-space: nowrap;
         }
     }
 }

@@ -7,7 +7,7 @@ function Home() {
                 <div className={styles.apresentacao}>
                     <p>
                         Olá! Crio<br />
-                        <span>aplicações web completas.</span>
+                        <span>aplicações web.</span>
                     </p>
                     <Link to='/sobre' className={`${styles.btn} ${styles.btn_red}`}>
                         Sobre mim
