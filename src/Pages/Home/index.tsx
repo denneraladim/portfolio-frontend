@@ -7,7 +7,7 @@ function Home() {
                 <div className={styles.apresentacao}>
                     <p>
                         Olá! Transformo<br />
-                        <span>ideias em<br />sites.</span>
+                        <span>ideias em sites.</span>
                     </p>
                     <Link to='/sobre' className={`${styles.btn} ${styles.btn_red}`}>
                         Saiba mais
