@@ -1,5 +1,6 @@
 @use '../../styles/colors';
 
+// Base: celular
 .sobre {
     width: 100%;
     min-height: 85vh;
@@ -12,8 +13,10 @@
 
 .bio {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 48px;
+    gap: 16px;
+    padding-inline: 20px;
     margin-bottom: 24px;
 
     span {
@@ -32,12 +35,12 @@
 }
 
 .Foto {
-    width: 250px;
-    height: 250px;
+    width: min(160px, 50vw);
+    height: auto;
 }
 
 .techs {
-    width: 60%;
+    width: 90%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -48,38 +51,42 @@
     width: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 12px;
 }
 
 .icone {
     font-size: 60px;
+    height: 40px;
     color: colors.$secondary;
 }
 
-@media(max-width: 768px){
-    .bio {
-        flex-direction: column;
-        padding-inline: 20px;
-        gap: 16px;
+@media (min-width: 481px) {
+    .Foto {
+        width: 190px;
     }
-    .bio img {
-        max-width: 50%;
+
+    .icones {
+        gap: 24px;
     }
-    .techs {
-        width: 90%;
+
+    .icone {
+        height: 60px;
     }
 }
 
-@media(max-width: 480px){
-    .bio img {
-        max-width: 60%;
+@media (min-width: 769px) {
+    .bio {
+        flex-direction: row;
+        gap: 48px;
     }
-    .icones {
-        gap: 8px;
+
+    .Foto {
+        flex-shrink: 0;
     }
-    .icone {
-        height: 40px;
+
+    .techs {
+        width: 60%;
     }
 }
