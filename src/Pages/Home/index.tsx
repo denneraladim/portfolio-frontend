@@ -6,9 +6,8 @@ function Home() {
             <section className={styles.home}>
                 <div className={styles.apresentacao}>
                     <p>
-                        Olá sou,<br />
-                        <span>Denner Aladim</span><br />
-                        Dev Front End
+                        Olá! Transformo<br />
+                        <span>ideias em<br />sites.</span>
                     </p>
                     <Link to='/sobre' className={`${styles.btn} ${styles.btn_red}`}>
                         Saiba mais
