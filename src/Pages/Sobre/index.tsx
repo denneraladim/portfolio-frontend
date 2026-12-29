@@ -1,7 +1,7 @@
 import { FaCss3, FaHtml5, FaJs, FaReact } from 'react-icons/fa';
 import styles from './Sobre.module.scss'
 import Foto from './images/denner.png'
-import { SiExpress, SiNodedotjs, SiPostgresql, SiPrisma, SiTypescript } from 'react-icons/si';
+import { SiExpress, SiNeon, SiNodedotjs, SiPostgresql, SiPrisma, SiRender, SiTypescript, SiVercel } from 'react-icons/si';
 
 
 function Sobre(){
@@ -34,6 +34,12 @@ function Sobre(){
                     <SiExpress className={styles.icone} title="Express"/>
                     <SiPostgresql className={styles.icone} title="PostgreSQL"/>
                     <SiPrisma className={styles.icone} title="Prisma"/>
+                    <SiNeon className={styles.icone} title="Neon"/>
+                 </div>
+                 <h4>Hospedagem</h4>
+                 <div className={styles.icones}>
+                    <SiRender className={styles.icone} title="Render"/>
+                    <SiVercel className={styles.icone} title="Vercel"/>
                  </div>
            </div>
         </section>
