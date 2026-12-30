@@ -88,7 +88,7 @@ VITE_NUMERO_WHATSAPP= # seu número, só com dígitos: código do país + DDD + 
 
 | Variável | Para que serve |
 | --- | --- |
-| `VITE_API_URL` | Endereço da API usado pelo proxy no seu computador. É opcional: sem ela, o proxy usa o endereço local da API |
+| `VITE_API_URL` | Endereço da API usado pelo proxy no seu computador. É opcional: sem ela, o proxy usa o endereço local da API. Não é usada na Vercel, onde o [vercel.json](vercel.json) encaminha o `/api` |
 | `VITE_NUMERO_WHATSAPP` | Número que recebe a mensagem do formulário de contato, só com dígitos, começando pelo código do país. No site publicado, é definido nas variáveis de ambiente da Vercel |
 
 ## Hospedagem
