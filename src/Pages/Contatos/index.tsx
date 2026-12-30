@@ -9,7 +9,7 @@ function Contatos(){
             <section className={styles.contatos}>
                 <h2>Contatos</h2>
                 <h3>Entre em Contato</h3>
-                <p>Para que possamos mais sobre.</p>
+                <p>Para que possamos conversar mais.</p>
                 <div className={styles.icones}>
 
                 <a href='https://www.github.com/denneraladim' target='_blank' rel='noopener noreferrer'>
