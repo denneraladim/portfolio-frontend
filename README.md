@@ -22,6 +22,7 @@ Cada item leva à documentação oficial.
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [ESLint](https://eslint.org/docs/latest/)
 - [Vitest](https://vitest.dev/) e [Testing Library](https://testing-library.com/docs/react-testing-library/intro/) (testes unitários)
+- [Cucumber](https://cucumber.io/docs/) (cenários de teste em português)
 
 A fonte é a [Inter](https://fonts.google.com/specimen/Inter), do Google Fonts.
 
@@ -106,6 +107,7 @@ VITE_NUMERO_WHATSAPP=5511999999999
 | `npm run preview` | Serve a versão de produção localmente |
 | `npm run lint` | Analisa o código com ESLint |
 | `npm test` | Roda os testes e observa as alterações |
+| `npm run test:cucumber` | Roda os cenários do Cucumber |
 
 ## Estrutura do projeto
 
@@ -148,6 +150,17 @@ npm test -- --run   # roda uma vez só
 | [Card.test.tsx](src/Components/Card/Card.test.tsx) | Os links e a imagem, em projetos com e sem back-end |
 
 Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test.tsx`. A configuração está em [vite.config.ts](vite.config.ts) e em [src/test/setup.ts](src/test/setup.ts).
+
+## Testes com Cucumber
+
+Os cenários são escritos em português, na pasta [features/](features/), e abrem o site inteiro com a API simulada. São 4 cenários, só dos fluxos principais:
+
+- **Projetos**: os projetos aparecem, e um aviso surge quando a API falha
+- **Contatos**: a mensagem abre o WhatsApp, e o formulário vazio não é enviado
+
+```bash
+npm run test:cucumber
+```
 
 ## Cores
 
