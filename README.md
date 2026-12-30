@@ -162,8 +162,6 @@ Os cenários são escritos em português, na pasta [features/](features/), e abr
 npm run test:cucumber
 ```
 
-O GitHub roda o lint, os testes, os cenários do Cucumber e o build a cada push no `main` e em cada pull request ([ci.yml](.github/workflows/ci.yml)).
-
 ## Cores
 
 As cores ficam em [src/styles/_colors.scss](src/styles/_colors.scss). Para usar em um módulo, importe o arquivo com o caminho relativo até ele:
