@@ -80,6 +80,11 @@ src/
 
 Inclua um item em [src/data/projetos.ts](src/data/projetos.ts) com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
 
+Dois campos são opcionais:
+
+- `imagem`: captura de tela do projeto, salva em `public/projetos/` e informada como `/projetos/nome-do-arquivo.png`. Sem ela, o card mostra o título no lugar.
+- `url_github_backend`: repositório do back-end. Com ele, o card exibe os botões "Front-end" e "Back-end" no lugar de "Código".
+
 ## Cores
 
 As cores ficam em [src/styles/_colors.scss](src/styles/_colors.scss). Para usar em um módulo, importe o arquivo com o caminho relativo até ele:
