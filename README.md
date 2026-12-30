@@ -4,7 +4,7 @@ Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com fo
 
 🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
-> ⏳ A API roda no plano gratuito do Render e dorme quando fica sem uso. Enquanto ela acorda, a página de Projetos mostra "Carregando projetos...".
+> ⏳ Depois de um tempo sem visitas, a lista de projetos pode demorar a aparecer. Enquanto isso, a página mostra "Carregando projetos...".
 
 ![Página de projetos do portfólio, com o card da Agência Turismo](docs/portfolio.png)
 
@@ -52,19 +52,6 @@ Todas as páginas ficam dentro da `PageBase` (Header, Container e Footer) como r
 
 O formulário de contato usa o [React Hook Form](https://react-hook-form.com/) com a validação da própria biblioteca. Os dois campos são obrigatórios, e um campo preenchido só com espaços é recusado. As regras estão em [src/Pages/Contatos/index.tsx](src/Pages/Contatos/index.tsx).
 
-## API
-
-A página de Projetos busca os dados na portfolio-api com `fetch`, sempre por `/api`, no mesmo endereço do site. A requisição está em [src/Pages/Projetos/index.tsx](src/Pages/Projetos/index.tsx).
-
-| Ambiente | Quem repassa `/api` | Para onde vai |
-| --- | --- | --- |
-| No seu computador | proxy do Vite, em [vite.config.ts](vite.config.ts) | `VITE_API_URL` ou o endereço local da API |
-| No site publicado | Vercel, pela rota em [vercel.json](vercel.json) | API publicada no Render |
-
-Para ver os projetos no seu computador, deixe a API rodando ou aponte `VITE_API_URL` para a API publicada.
-
-Enquanto a resposta não chega, a página mostra "Carregando projetos..."; se a requisição falhar ou passar de 90 segundos, mostra um aviso de erro.
-
 ## Como executar
 
 É preciso ter o [Node.js](https://nodejs.org/) 20.19+ ou 22.12+.
@@ -75,8 +62,6 @@ cd portfolio-frontend
 npm install
 npm run dev
 ```
-
-O endereço da aplicação aparece no terminal.
 
 ### Arquivo `.env`
 
@@ -94,9 +79,7 @@ VITE_NUMERO_WHATSAPP= # seu número, só com dígitos: código do país + DDD + 
 ## Hospedagem
 
 - **Site:** [Vercel](https://vercel.com/docs), que publica automaticamente a cada push no `main`. O [vercel.json](vercel.json) faz as páginas internas abrirem direto pelo endereço
-- **API:** [Render](https://render.com/docs), no plano gratuito
-- O [vercel.json](vercel.json) também repassa `/api` para a API no Render
-- Quando uma mudança envolve os dois projetos, publique a API antes do site
+- O [vercel.json](vercel.json) também repassa `/api` para a API publicada
 
 ## Scripts
 
@@ -124,15 +107,6 @@ src/
 └── index.scss    estilos globais
 ```
 
-## Como adicionar um projeto
-
-Os projetos vêm da portfolio-api, então cadastre o item lá, com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
-
-Dois campos são opcionais:
-
-- `imagem`: captura de tela do projeto, salva em `public/projetos/` e informada como `/projetos/nome-do-arquivo.png`. Sem ela, o card mostra o título no lugar.
-- `url_github_backend`: repositório do back-end. Com ele, o card exibe os botões "Front-end" e "Back-end" no lugar de "Código".
-
 ## Testes unitários
 
 Os testes usam [Vitest](https://vitest.dev/) e [Testing Library](https://testing-library.com/docs/react-testing-library/intro/), com o [jsdom](https://github.com/jsdom/jsdom) simulando o navegador.
@@ -153,7 +127,7 @@ Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test
 
 ## Testes com Cucumber
 
-Os cenários são escritos em português, na pasta [features/](features/), e abrem o site inteiro com a API simulada. São 4 cenários, só dos fluxos principais:
+Os cenários são escritos em português, na pasta [features/](features/), e abrem o site inteiro com a API simulada. São 4 cenários, só dos fluxos principais (o Cucumber pede Node.js 22 ou mais novo):
 
 - **Projetos**: os projetos aparecem, e um aviso surge quando a API falha
 - **Contatos**: a mensagem abre o WhatsApp, e o formulário vazio não é enviado
