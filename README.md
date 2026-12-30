@@ -83,7 +83,7 @@ O endereço da aplicação aparece no terminal.
 Crie o arquivo `.env` na raiz do projeto, como no exemplo abaixo, e reinicie o `npm run dev` depois de alterá-lo. Ele não vai para o GitHub.
 
 ```env
-VITE_NUMERO_WHATSAPP=5511999999999
+VITE_NUMERO_WHATSAPP= # seu número, só com dígitos: código do país + DDD + número
 ```
 
 | Variável | Para que serve |
