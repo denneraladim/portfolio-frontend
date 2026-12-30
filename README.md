@@ -60,13 +60,17 @@ npm install
 npm run dev
 ```
 
-Para buscar os projetos da [portfolio-api](https://github.com/denneraladim/portfolio-api), defina no `.env`:
+A página de Projetos busca os dados na [portfolio-api](https://github.com/denneraladim/portfolio-api), sempre por `/api`, no mesmo endereço do site:
 
-```
-VITE_API_URL=http://localhost:3000
-```
+- **No seu computador**, o proxy do Vite ([vite.config.ts](vite.config.ts)) repassa para `http://localhost:3000`. Para usar outro endereço, defina no `.env`:
 
-Os projetos vêm só da API. Sem essa variável, ou se a API não responder, a página mostra um aviso de erro.
+  ```
+  VITE_API_URL=http://localhost:3000
+  ```
+
+- **No site publicado**, a Vercel repassa para a API no Render, pela rota em [vercel.json](vercel.json).
+
+Se a API não responder, a página mostra um aviso de erro.
 
 A aplicação abre em http://localhost:5173/.
 
@@ -104,6 +108,7 @@ Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test
 src/
 ├── Components/   componentes reutilizáveis (Header, Footer, Container e Card)
 ├── Pages/        uma pasta por página, mais o PageBase (layout comum)
+├── services/     configuração do Axios
 ├── data/         tipo dos projetos e número do WhatsApp
 ├── styles/       cores em _colors.scss
 ├── test/         configuração dos testes

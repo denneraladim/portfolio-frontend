@@ -1,20 +1,17 @@
 import { useEffect, useState } from "react";
-import axios from "axios";
 import Card from "../../Components/Card";
 import styles from './Projetos.module.scss'
+import { api } from "../../services/api";
 import type { Projeto } from "../../data/projetos";
 
 function Projetos() {
-    const apiUrl = import.meta.env.VITE_API_URL?.replace(/\/$/, "");
     const [projetos, setProjetos] = useState<Projeto[]>([]);
-    const [situacao, setSituacao] = useState(apiUrl ? "carregando" : "erro");
+    const [situacao, setSituacao] = useState("carregando");
 
     useEffect(() => {
-        if (!apiUrl) return;
-
         const controle = new AbortController();
 
-        axios.get<Projeto[]>(`${apiUrl}/projects`, { signal: controle.signal })
+        api.get<Projeto[]>("/projects", { signal: controle.signal })
             .then(({ data }) => {
                 if (!Array.isArray(data)) return setSituacao("erro");
                 setProjetos(data);
@@ -26,7 +23,7 @@ function Projetos() {
             });
 
         return () => controle.abort();
-    }, [apiUrl]);
+    }, []);
 
     return (
         <section className={styles.projetos}>

@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react'
-import axios from 'axios'
+import { api } from '../../services/api'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import Projetos from '.'
 
@@ -13,23 +13,20 @@ const projetoDaApi = {
 
 describe('Projetos', () => {
     afterEach(() => {
-        vi.unstubAllEnvs()
         vi.restoreAllMocks()
     })
 
     it('mostra os projetos da API', async () => {
-        vi.stubEnv('VITE_API_URL', 'https://api.exemplo.com/')
-        const getFalso = vi.spyOn(axios, 'get').mockResolvedValue({ data: [projetoDaApi] })
+        const getFalso = vi.spyOn(api, 'get').mockResolvedValue({ data: [projetoDaApi] })
 
         render(<Projetos />)
 
         expect(await screen.findByRole('heading', { name: 'Projeto vindo da API' })).toBeInTheDocument()
-        expect(getFalso).toHaveBeenCalledWith('https://api.exemplo.com/projects', expect.anything())
+        expect(getFalso).toHaveBeenCalledWith('/projects', expect.anything())
     })
 
     it('mostra um aviso quando a API falha', async () => {
-        vi.stubEnv('VITE_API_URL', 'https://api.exemplo.com')
-        const getFalso = vi.spyOn(axios, 'get').mockRejectedValue(new Error('sem conexão'))
+        const getFalso = vi.spyOn(api, 'get').mockRejectedValue(new Error('sem conexão'))
 
         render(<Projetos />)
 
