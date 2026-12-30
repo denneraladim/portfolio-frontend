@@ -17,7 +17,7 @@ Cada item leva à documentação oficial.
 - [ESLint](https://eslint.org/docs/latest/)
 - [Vitest](https://vitest.dev/) e [Testing Library](https://testing-library.com/docs/react-testing-library/intro/) (testes unitários)
 
-A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google Fonts.
+A fonte é a [Inter](https://fonts.google.com/specimen/Inter), do Google Fonts.
 
 ## Funcionalidades
 
