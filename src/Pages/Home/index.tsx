@@ -6,7 +6,7 @@ function Home() {
             <section className={styles.home}>
                 <div className={styles.apresentacao}>
                     <h1>
-                        Olá! Crio<br />
+                        Olá! Desenvolvo<br />
                         <span>aplicações web.</span>
                     </h1>
                     <div className={styles.botoes}>
