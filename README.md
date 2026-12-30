@@ -1,6 +1,6 @@
 # Portfolio React
 
-Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade. Os projetos exibidos vêm da [portfolio-api](https://github.com/denneraladim/portfolio-api), consumida com Axios, e o formulário de contato abre a conversa no WhatsApp.
+Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade. Os projetos exibidos vêm da portfolio-api, consumida com Axios, e o formulário de contato abre a conversa no WhatsApp.
 
 🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
@@ -78,12 +78,12 @@ VITE_NUMERO_WHATSAPP=5511999999999
 
 ## API
 
-A página de Projetos busca os dados na [portfolio-api](https://github.com/denneraladim/portfolio-api) com o Axios, sempre por `/api`, no mesmo endereço do site. A configuração está em [src/services/api.ts](src/services/api.ts).
+A página de Projetos busca os dados na portfolio-api com o Axios, sempre por `/api`, no mesmo endereço do site. A configuração está em [src/services/api.ts](src/services/api.ts).
 
 | Ambiente | Quem repassa `/api` | Para onde vai |
 | --- | --- | --- |
 | No seu computador | proxy do Vite, em [vite.config.ts](vite.config.ts) | `VITE_API_URL` ou `http://localhost:3000` |
-| No site publicado | Vercel, pela rota em [vercel.json](vercel.json) | `https://portfolio-api-kw1f.onrender.com` |
+| No site publicado | Vercel, pela rota em [vercel.json](vercel.json) | API publicada no Render |
 
 Para ver os projetos no seu computador, deixe a API rodando ou aponte `VITE_API_URL` para a API publicada.
 
@@ -135,7 +135,7 @@ src/
 
 ## Como adicionar um projeto
 
-Os projetos vêm da [portfolio-api](https://github.com/denneraladim/portfolio-api), então cadastre o item lá, com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
+Os projetos vêm da portfolio-api, então cadastre o item lá, com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
 
 Dois campos são opcionais:
 
