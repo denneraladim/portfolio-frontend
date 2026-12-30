@@ -15,6 +15,7 @@ Cada item leva à documentação oficial.
 - [Sass](https://sass-lang.com/documentation/) (CSS Modules)
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [ESLint](https://eslint.org/docs/latest/)
+- [Vitest](https://vitest.dev/) e [Testing Library](https://testing-library.com/docs/react-testing-library/intro/) (testes unitários)
 
 A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google Fonts.
 
@@ -61,6 +62,24 @@ A aplicação abre em http://localhost:5173/.
 | `npm run build` | Verifica os tipos e gera a versão de produção |
 | `npm run preview` | Serve a versão de produção localmente |
 | `npm run lint` | Analisa o código com ESLint |
+| `npm test` | Roda os testes e observa as alterações |
+
+## Testes unitários
+
+Os testes usam [Vitest](https://vitest.dev/) e [Testing Library](https://testing-library.com/docs/react-testing-library/intro/), com o [jsdom](https://github.com/jsdom/jsdom) simulando o navegador.
+
+```bash
+npm test            # fica observando e roda de novo a cada alteração
+npm test -- --run   # roda uma vez só
+```
+
+| Teste | O que verifica |
+| --- | --- |
+| [Contatos.test.tsx](src/Pages/Contatos/Contatos.test.tsx) | O link do WhatsApp montado com o nome e a mensagem, e o bloqueio de envio com os campos vazios |
+| [Header.test.tsx](src/Components/Header/Header.test.tsx) | Os links do menu, e o menu abrindo no botão e fechando ao clicar em um link |
+| [Card.test.tsx](src/Components/Card/Card.test.tsx) | Os links e a imagem, em projetos com e sem back-end |
+
+Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test.tsx`. A configuração está em [vite.config.ts](vite.config.ts) e em [src/test/setup.ts](src/test/setup.ts).
 
 ## Estrutura do projeto
 
@@ -70,6 +89,7 @@ src/
 ├── Pages/        uma pasta por página, mais o PageBase (layout comum)
 ├── data/         lista dos projetos exibidos nos cards
 ├── styles/       cores em _colors.scss
+├── test/         configuração dos testes
 ├── App.tsx       componente raiz
 ├── routes.tsx    rotas
 ├── main.tsx      ponto de entrada
