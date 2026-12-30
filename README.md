@@ -23,7 +23,7 @@ A fonte é a [Fira Code](https://fonts.google.com/specimen/Fira+Code), do Google
 - **Home**: apresentação, com os botões "Ver projetos" e "Sobre mim"
 - **Sobre**: foto, texto de apresentação e as tecnologias, com ícone e nome, divididas em grupos de front-end (HTML, CSS, Sass, JavaScript, TypeScript e React), de back-end (Node.js e Express) e de banco de dados e ORM (PostgreSQL e Prisma)
 - **Projetos**: um card para cada projeto, com imagem, título, descrição e os botões "Ver projeto" e de código no GitHub (front-end e, quando houver, back-end), que abrem em uma nova aba
-- **Contatos**: links para o GitHub e o LinkedIn
+- **Contatos**: formulário com nome e mensagem que abre a conversa no WhatsApp
 - **Página 404** para endereços inexistentes
 - **Menu sanduíche** em telas menores, com o estado controlado por `useState`
 - **Rodapé** com o ano atualizado automaticamente
@@ -101,7 +101,7 @@ As cores ficam em [src/styles/_colors.scss](src/styles/_colors.scss). Para usar 
 
 O layout usa media queries para se adaptar a celulares e telas maiores.
 
-O Header, o Footer e as páginas Home, Sobre, Projetos e 404 seguem o **mobile first**: o estilo base é o do celular e `@media (min-width)` ajusta as telas maiores. A página Contatos ainda parte do computador, com `@media (max-width)`.
+O Header, o Footer e todas as páginas seguem o **mobile first**: o estilo base é o do celular e `@media (min-width)` ajusta as telas maiores.
 
 ## Licença
 
