@@ -24,7 +24,20 @@ describe('Contatos', () => {
         )
     })
 
-    it('não envia com os campos vazios', async () => {
+    it('não aceita campos só com espaços', async () => {
+        const open = vi.spyOn(window, 'open').mockImplementation(() => null)
+        const user = userEvent.setup()
+        render(<Contatos />)
+
+        await user.type(screen.getByRole('textbox', { name: 'Seu nome' }), '   ')
+        await user.type(screen.getByRole('textbox', { name: 'Sua mensagem' }), '   ')
+        await user.click(screen.getByRole('button', { name: 'Enviar via WhatsApp' }))
+
+        expect(open).not.toHaveBeenCalled()
+        expect(screen.getAllByRole('alert')).toHaveLength(2)
+    })
+
+    it('não envia com os campos vazios e mostra os avisos', async () => {
         const open = vi.spyOn(window, 'open').mockImplementation(() => null)
         const user = userEvent.setup()
         render(<Contatos />)
@@ -32,5 +45,7 @@ describe('Contatos', () => {
         await user.click(screen.getByRole('button', { name: 'Enviar via WhatsApp' }))
 
         expect(open).not.toHaveBeenCalled()
+        expect(screen.getByText('Informe seu nome')).toBeInTheDocument()
+        expect(screen.getByText('Escreva sua mensagem')).toBeInTheDocument()
     })
 })

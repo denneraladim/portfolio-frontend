@@ -12,6 +12,7 @@ Cada item leva à documentação oficial.
 - [TypeScript](https://www.typescriptlang.org/docs/)
 - [Vite 6](https://vite.dev/)
 - [React Router DOM 7](https://reactrouter.com/)
+- [React Hook Form](https://react-hook-form.com/) (formulário de contato), com [Yup](https://github.com/jquense/yup) na validação
 - [Sass](https://sass-lang.com/documentation/) (CSS Modules)
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [ESLint](https://eslint.org/docs/latest/)
@@ -75,7 +76,7 @@ npm test -- --run   # roda uma vez só
 
 | Teste | O que verifica |
 | --- | --- |
-| [Contatos.test.tsx](src/Pages/Contatos/Contatos.test.tsx) | O link do WhatsApp montado com o nome e a mensagem, e o bloqueio de envio com os campos vazios |
+| [Contatos.test.tsx](src/Pages/Contatos/Contatos.test.tsx) | O link do WhatsApp montado com o nome e a mensagem, e o bloqueio de envio com os campos vazios ou só com espaços, com os avisos na tela |
 | [Header.test.tsx](src/Components/Header/Header.test.tsx) | Os links do menu, e o menu abrindo no botão e fechando ao clicar em um link |
 | [Card.test.tsx](src/Components/Card/Card.test.tsx) | Os links e a imagem, em projetos com e sem back-end |
 

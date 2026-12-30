@@ -32,6 +32,17 @@
     border: 1px solid rgba(colors.$colorPrimary, 0.12);
     border-radius: 16px;
 
+    .campo {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        span {
+            font-size: 14px;
+            color: colors.$red;
+        }
+    }
+
     input,
     textarea {
         width: 100%;
@@ -46,6 +57,10 @@
 
         &::placeholder {
             color: rgba(colors.$colorPrimary, 0.6);
+        }
+
+        &[aria-invalid='true'] {
+            border-color: colors.$red;
         }
 
         &:focus {
