@@ -4,7 +4,6 @@ import * as yup from 'yup'
 import { numeroWhatsApp } from '../../data/contato'
 import styles from './Contatos.module.scss'
 
-// O trim tira os espaços das pontas antes de validar e de enviar
 const esquema = yup.object({
     nome: yup.string().trim().required('Informe seu nome'),
     mensagem: yup.string().trim().required('Escreva sua mensagem')

@@ -1,6 +1,5 @@
 @use '../../styles/colors';
 
-// Base: celular
 .home {
     width: 100%;
     min-height: 90vh;
@@ -59,7 +58,6 @@
     }
 }
 
-// botão secundário: só contorno, para não competir com o principal
 .btn_outline {
     border: 2px solid colors.$colorPrimary;
     color: colors.$colorPrimary;

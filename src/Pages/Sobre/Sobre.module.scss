@@ -1,6 +1,5 @@
 @use '../../styles/colors';
 
-// Base: celular
 .sobre {
     width: 100%;
     min-height: 85vh;
@@ -30,7 +29,6 @@
     }
 }
 
-// linhas muito longas cansam a leitura no computador
 .textos {
     max-width: 600px;
 }

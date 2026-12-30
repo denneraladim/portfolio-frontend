@@ -1,10 +1,8 @@
 @use '../../styles/colors';
 
-// Base: celular
 .projetos {
     width: 100%;
     min-height: 90vh;
-    // o espaço de baixo evita que o rodapé fixo cubra o último card
     padding: 40px 16px 80px;
 
     h1 {

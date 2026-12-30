@@ -18,7 +18,6 @@ function Projetos() {
                 setSituacao("pronto");
             })
             .catch(() => {
-                // O cancelamento ao sair da página não é um erro
                 if (!controle.signal.aborted) setSituacao("erro");
             });
 

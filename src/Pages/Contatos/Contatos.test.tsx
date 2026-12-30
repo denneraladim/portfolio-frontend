@@ -3,7 +3,6 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 import Contatos from '.'
 
-// Número fixo para o teste não depender do .env
 vi.mock('../../data/contato', () => ({ numeroWhatsApp: '5500000000000' }))
 
 describe('Contatos', () => {
