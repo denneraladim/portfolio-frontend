@@ -74,6 +74,12 @@
         resize: vertical;
     }
 
+    .aviso {
+        font-size: 13px;
+        text-align: center;
+        color: colors.$colorPrimary;
+    }
+
     button {
         min-height: 48px;
         font-family: inherit;

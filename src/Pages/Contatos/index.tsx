@@ -66,6 +66,9 @@ function Contatos(){
                     )}
                 </div>
                 <button type='submit'>Enviar via WhatsApp</button>
+                <p className={styles.aviso}>
+                    Seu nome e sua mensagem não são armazenados neste site. Eles são usados apenas para abrir a conversa no WhatsApp e responder ao seu contato.
+                </p>
             </form>
         </section>
     )
