@@ -57,6 +57,14 @@ npm install
 npm run dev
 ```
 
+Para buscar os projetos da [portfolio-api](https://github.com/denneraladim/portfolio-api), defina no `.env`:
+
+```
+VITE_API_URL=http://localhost:3000
+```
+
+Sem essa variável, ou se a API não responder, a página usa a lista local.
+
 A aplicação abre em http://localhost:5173/.
 
 ## Scripts
@@ -82,6 +90,7 @@ npm test -- --run   # roda uma vez só
 | --- | --- |
 | [Contatos.test.tsx](src/Pages/Contatos/Contatos.test.tsx) | O link do WhatsApp montado com o nome e a mensagem, e o bloqueio de envio com os campos vazios ou só com espaços, com os avisos na tela |
 | [Header.test.tsx](src/Components/Header/Header.test.tsx) | Os links do menu, e o menu abrindo no botão e fechando ao clicar em um link |
+| [Projetos.test.tsx](src/Pages/Projetos/Projetos.test.tsx) | Os projetos vindos da API, e a lista local quando ela falha |
 | [Card.test.tsx](src/Components/Card/Card.test.tsx) | Os links e a imagem, em projetos com e sem back-end |
 
 Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test.tsx`. A configuração está em [vite.config.ts](vite.config.ts) e em [src/test/setup.ts](src/test/setup.ts).
@@ -103,7 +112,7 @@ src/
 
 ## Como adicionar um projeto
 
-Inclua um item em [src/data/projetos.ts](src/data/projetos.ts) com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
+Os projetos vêm da portfolio-api; a lista local é a reserva, então inclua o item nos dois lugares. Aqui, inclua um item em [src/data/projetos.ts](src/data/projetos.ts) com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
 
 Dois campos são opcionais:
 
