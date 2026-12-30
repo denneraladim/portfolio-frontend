@@ -4,6 +4,8 @@ Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com fo
 
 🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
+![Página de projetos do portfólio, com o card da Agência Turismo](docs/portfolio.png)
+
 ## Tecnologias
 
 Cada item leva à documentação oficial.
