@@ -1,15 +1,15 @@
-import { yupResolver } from '@hookform/resolvers/yup'
 import { useForm } from 'react-hook-form'
-import * as yup from 'yup'
 import { numeroWhatsApp } from '../../data/contato'
 import styles from './Contatos.module.scss'
 
-const esquema = yup.object({
-    nome: yup.string().trim().required('Informe seu nome'),
-    mensagem: yup.string().trim().required('Escreva sua mensagem')
-})
+type Formulario = {
+    nome: string
+    mensagem: string
+}
 
-type Formulario = yup.InferType<typeof esquema>
+const obrigatorio = (aviso: string) => ({
+    validate: (valor: string) => valor.trim() !== '' || aviso
+})
 
 function Contatos(){
     const {
@@ -17,12 +17,11 @@ function Contatos(){
         handleSubmit,
         formState: { errors }
     } = useForm<Formulario>({
-        resolver: yupResolver(esquema),
         defaultValues: { nome: '', mensagem: '' }
     })
 
     function enviar({ nome, mensagem }: Formulario) {
-        const texto = `Olá! Meu nome é ${nome}.\n\n${mensagem}`
+        const texto = `Olá! Meu nome é ${nome.trim()}.\n\n${mensagem.trim()}`
         window.open(
             `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`,
             '_blank',
@@ -44,7 +43,7 @@ function Contatos(){
                         aria-invalid={Boolean(errors.nome)}
                         aria-describedby={errors.nome ? 'erro-nome' : undefined}
                         autoComplete='name'
-                        {...register('nome')}
+                        {...register('nome', obrigatorio('Informe seu nome'))}
                     />
                     {errors.nome && (
                         <span id='erro-nome' role='alert'>{errors.nome.message}</span>
@@ -58,7 +57,7 @@ function Contatos(){
                         aria-invalid={Boolean(errors.mensagem)}
                         aria-describedby={errors.mensagem ? 'erro-mensagem' : undefined}
                         rows={4}
-                        {...register('mensagem')}
+                        {...register('mensagem', obrigatorio('Escreva sua mensagem'))}
                     />
                     {errors.mensagem && (
                         <span id='erro-mensagem' role='alert'>{errors.mensagem.message}</span>

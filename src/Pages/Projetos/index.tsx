@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import Card from "../../Components/Card";
 import styles from './Projetos.module.scss'
-import { api } from "../../services/api";
 import type { Projeto } from "../../data/projetos";
 
 function Projetos() {
@@ -11,17 +10,28 @@ function Projetos() {
     useEffect(() => {
         const controle = new AbortController();
 
-        api.get<Projeto[]>("/projects", { signal: controle.signal })
-            .then(({ data }) => {
-                if (!Array.isArray(data)) return setSituacao("erro");
-                setProjetos(data);
+        // O Render gratuito pode demorar a acordar
+        const limite = setTimeout(() => controle.abort(), 90_000);
+        let ativo = true;
+
+        fetch("/api/projects", { signal: controle.signal })
+            .then(async (resposta) => {
+                if (!resposta.ok) return setSituacao("erro");
+                const dados: unknown = await resposta.json();
+                if (!Array.isArray(dados)) return setSituacao("erro");
+                setProjetos(dados);
                 setSituacao("pronto");
             })
             .catch(() => {
-                if (!controle.signal.aborted) setSituacao("erro");
-            });
+                if (ativo) setSituacao("erro");
+            })
+            .finally(() => clearTimeout(limite));
 
-        return () => controle.abort();
+        return () => {
+            ativo = false;
+            clearTimeout(limite);
+            controle.abort();
+        };
     }, []);
 
     return (

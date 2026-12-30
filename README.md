@@ -1,6 +1,6 @@
 # Portfolio React
 
-Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade. Os projetos exibidos vêm da portfolio-api, consumida com Axios, e o formulário de contato abre a conversa no WhatsApp.
+Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade. Os projetos exibidos vêm da portfolio-api, consumida com fetch, e o formulário de contato abre a conversa no WhatsApp.
 
 🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
@@ -14,8 +14,8 @@ Cada item leva à documentação oficial.
 - [TypeScript](https://www.typescriptlang.org/docs/)
 - [Vite 6](https://vite.dev/)
 - [React Router DOM 7](https://reactrouter.com/)
-- [Axios](https://axios-http.com/ptbr/docs/intro) (requisição à API)
-- [React Hook Form](https://react-hook-form.com/) (formulário de contato), com [Yup](https://github.com/jquense/yup) na validação
+- [Fetch API](https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API) (requisição à API)
+- [React Hook Form](https://react-hook-form.com/) (formulário de contato e validação)
 - [Sass](https://sass-lang.com/documentation/) (CSS Modules)
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [ESLint](https://eslint.org/docs/latest/)
@@ -47,7 +47,7 @@ Todas as páginas ficam dentro da `PageBase` (Header, Container e Footer) como r
 
 ## Validação do formulário
 
-O formulário de contato usa o [React Hook Form](https://react-hook-form.com/) com validação em [Yup](https://github.com/jquense/yup). Os dois campos são obrigatórios, e um campo preenchido só com espaços é recusado. As regras estão no esquema em [src/Pages/Contatos/index.tsx](src/Pages/Contatos/index.tsx).
+O formulário de contato usa o [React Hook Form](https://react-hook-form.com/) com a validação da própria biblioteca. Os dois campos são obrigatórios, e um campo preenchido só com espaços é recusado. As regras estão em [src/Pages/Contatos/index.tsx](src/Pages/Contatos/index.tsx).
 
 ## Como executar
 
@@ -78,7 +78,7 @@ VITE_NUMERO_WHATSAPP=5511999999999
 
 ## API
 
-A página de Projetos busca os dados na portfolio-api com o Axios, sempre por `/api`, no mesmo endereço do site. A configuração está em [src/services/api.ts](src/services/api.ts).
+A página de Projetos busca os dados na portfolio-api com `fetch`, sempre por `/api`, no mesmo endereço do site. A requisição está em [src/Pages/Projetos/index.tsx](src/Pages/Projetos/index.tsx).
 
 | Ambiente | Quem repassa `/api` | Para onde vai |
 | --- | --- | --- |
@@ -123,7 +123,6 @@ Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test
 src/
 ├── Components/   componentes reutilizáveis (Header, Footer, Container e Card)
 ├── Pages/        uma pasta por página, mais o PageBase (layout comum)
-├── services/     configuração do Axios
 ├── data/         tipo dos projetos e número do WhatsApp
 ├── styles/       cores em _colors.scss
 ├── test/         configuração dos testes
