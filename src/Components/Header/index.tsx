@@ -27,14 +27,17 @@ const toggleMenu = () => {
                 <Link to='/projetos'>Projetos</Link>
                 <Link to='/contatos'>Contatos</Link>
             </nav>
-            <div 
-            className={styles.menuButton}
-            onClick={toggleMenu}
+            <button
+              type='button'
+              className={styles.menuButton}
+              onClick={toggleMenu}
+              aria-label={showMenu ? 'Fechar menu' : 'Abrir menu'}
+              aria-expanded={showMenu}
             >
                <span className={styles.linha}></span>
                 <span className={styles.linha}></span>
                 <span className={styles.linha}></span>
-            </div>
+            </button>
         </header>
     )
 }
