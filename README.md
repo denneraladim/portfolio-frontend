@@ -1,6 +1,6 @@
 # Portfolio React
 
-Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade.
+Portfólio pessoal de Denner Aladim, desenvolvido com React e TypeScript, com foco em componentização, rotas e responsividade. Os projetos exibidos vêm da [portfolio-api](https://github.com/denneraladim/portfolio-api), consumida com Axios, e o formulário de contato abre a conversa no WhatsApp.
 
 🔗 Projeto online: https://portfolio-frontend-topaz-pi.vercel.app/
 
@@ -60,19 +60,34 @@ npm install
 npm run dev
 ```
 
-A página de Projetos busca os dados na [portfolio-api](https://github.com/denneraladim/portfolio-api), sempre por `/api`, no mesmo endereço do site:
-
-- **No seu computador**, o proxy do Vite ([vite.config.ts](vite.config.ts)) repassa para `http://localhost:3000`. Para usar outro endereço, defina no `.env`:
-
-  ```
-  VITE_API_URL=http://localhost:3000
-  ```
-
-- **No site publicado**, a Vercel repassa para a API no Render, pela rota em [vercel.json](vercel.json).
-
-Se a API não responder, a página mostra um aviso de erro.
-
 A aplicação abre em http://localhost:5173/.
+
+### Variáveis de ambiente
+
+Crie um arquivo `.env` na raiz do projeto e reinicie o `npm run dev` depois de alterá-lo:
+
+```
+VITE_API_URL=http://localhost:3000
+VITE_NUMERO_WHATSAPP=5511999999999
+```
+
+| Variável | Para que serve |
+| --- | --- |
+| `VITE_API_URL` | Endereço da API usado pelo proxy no seu computador. É opcional: o padrão é `http://localhost:3000` |
+| `VITE_NUMERO_WHATSAPP` | Número que recebe a mensagem do formulário de contato, só com dígitos, começando pelo código do país. No site publicado, é definido nas variáveis de ambiente da Vercel |
+
+## API
+
+A página de Projetos busca os dados na [portfolio-api](https://github.com/denneraladim/portfolio-api) com o Axios, sempre por `/api`, no mesmo endereço do site. A configuração está em [src/services/api.ts](src/services/api.ts).
+
+| Ambiente | Quem repassa `/api` | Para onde vai |
+| --- | --- | --- |
+| No seu computador | proxy do Vite, em [vite.config.ts](vite.config.ts) | `VITE_API_URL` ou `http://localhost:3000` |
+| No site publicado | Vercel, pela rota em [vercel.json](vercel.json) | `https://portfolio-api-kw1f.onrender.com` |
+
+Para ver os projetos no seu computador, deixe a API rodando ou aponte `VITE_API_URL` para a API publicada.
+
+Enquanto a resposta não chega, a página mostra "Carregando projetos..."; se a requisição falhar ou passar de 90 segundos, mostra um aviso de erro.
 
 ## Scripts
 
