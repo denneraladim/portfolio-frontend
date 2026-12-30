@@ -6,11 +6,13 @@ function Projetos() {
     return (
         <section className={styles.projetos}>
             <h2>Meus Projetos</h2>
-            <div className={styles.lista}>
+            <ul className={styles.lista}>
                 {projetos.map(({ id, ...projeto }) => (
-                    <Card key={id} {...projeto} />
+                    <li key={id}>
+                        <Card {...projeto} />
+                    </li>
                 ))}
-            </div>
+            </ul>
         </section>
     )
 }

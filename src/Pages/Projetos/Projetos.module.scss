@@ -20,6 +20,14 @@
     align-items: center;
     gap: 24px;
     margin-top: 24px;
+    list-style: none;
+
+    li {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        max-width: 320px;
+    }
 }
 
 @media (min-width: 481px) {
@@ -32,9 +40,5 @@
         flex-wrap: wrap;
         align-items: stretch;
         justify-content: center;
-    }
-
-    .lista > article {
-        width: min(320px, 100%);
     }
 }

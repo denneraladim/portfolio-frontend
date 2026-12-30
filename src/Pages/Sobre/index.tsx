@@ -37,7 +37,7 @@ const grupos = [
 function Sobre() {
     return (
         <section className={styles.sobre}>
-            <div className={styles.bio}>
+            <section className={styles.bio}>
                 <img src={Foto} alt="Foto" className={styles.Foto} />
                 <div className={styles.textos}>
                     <h2>Sobre</h2>
@@ -46,8 +46,8 @@ function Sobre() {
                     <p>Focado em aplicações web com TypeScript, React, Node.js e PostgreSQL. Gosto de transformar requisitos em interfaces responsivas, APIs seguras e bancos bem modelados, do protótipo ao deploy. Busco minha primeira oportunidade profissional para evoluir em código, arquitetura e trabalho em equipe.</p>
 
                 </div>
-            </div>
-            <div className={styles.techs}>
+            </section>
+            <section className={styles.techs}>
                 <h3>Techs</h3>
                 {grupos.map((grupo) => (
                     <Fragment key={grupo.titulo}>
@@ -62,7 +62,7 @@ function Sobre() {
                         </ul>
                     </Fragment>
                 ))}
-            </div>
+            </section>
         </section>
     )
 }

@@ -5,10 +5,10 @@ function Home() {
     return (
             <section className={styles.home}>
                 <div className={styles.apresentacao}>
-                    <p>
+                    <h1>
                         Olá! Crio<br />
                         <span>aplicações web.</span>
-                    </p>
+                    </h1>
                     <div className={styles.botoes}>
                         <Link to='/projetos' className={`${styles.btn} ${styles.btn_red}`}>
                             Ver projetos
