@@ -4,7 +4,7 @@ function Page404(){
     return (
         <>
             <section className={styles.page404}>
-                <h2 className={styles.titulo2}>Algo deu errado!</h2>
+                <h1 className={styles.titulo2}>Algo deu errado!</h1>
                 <div className={styles.textos}>
                     <span className={styles.texto_grande}>404</span><br/>
                     <strong className={styles.texto_vermelho}>Página Não Localizada!</strong>

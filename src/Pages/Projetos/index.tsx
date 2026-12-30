@@ -5,7 +5,7 @@ import projetos from "../../data/projetos";
 function Projetos() {
     return (
         <section className={styles.projetos}>
-            <h2>Meus Projetos</h2>
+            <h1>Meus Projetos</h1>
             <ul className={styles.lista}>
                 {projetos.map(({ id, ...projeto }) => (
                     <li key={id}>

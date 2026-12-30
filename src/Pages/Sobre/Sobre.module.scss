@@ -35,8 +35,13 @@
     max-width: 600px;
 }
 
-.textos h2, p {
+.textos h1,
+.textos p {
     margin-bottom: 16px;
+}
+
+.textos h1 {
+    font-size: 24px;
 }
 
 .Foto {

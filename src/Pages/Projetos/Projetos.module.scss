@@ -7,7 +7,7 @@
     // o espaço de baixo evita que o rodapé fixo cubra o último card
     padding: 40px 16px 80px;
 
-    h2 {
+    h1 {
         text-align: center;
         font-size: 28px;
         color: colors.$colorPrimary;
@@ -31,7 +31,7 @@
 }
 
 @media (min-width: 481px) {
-    .projetos h2 {
+    .projetos h1 {
         font-size: 40px;
     }
 

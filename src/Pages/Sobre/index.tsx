@@ -38,9 +38,9 @@ function Sobre() {
     return (
         <section className={styles.sobre}>
             <section className={styles.bio}>
-                <img src={Foto} alt="Foto" className={styles.Foto} />
+                <img src={Foto} alt="Foto de Denner Aladim" className={styles.Foto} />
                 <div className={styles.textos}>
-                    <h2>Sobre</h2>
+                    <h1>Sobre</h1>
                     <p>Sou <span>Denner Aladim</span><br />
                         <strong>Desenvolvedor Full-Stack</strong></p>
                     <p>Focado em aplicações web com TypeScript, React, Node.js e PostgreSQL. Gosto de transformar requisitos em interfaces responsivas, APIs seguras e bancos bem modelados, do protótipo ao deploy. Busco minha primeira oportunidade profissional para evoluir em código, arquitetura e trabalho em equipe.</p>

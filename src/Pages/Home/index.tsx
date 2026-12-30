@@ -19,7 +19,7 @@ function Home() {
                     </div>
                 </div>
                 <figure>
-                    <img src="/developer_blue.svg" alt="Imagem da Home" />
+                    <img src="/developer_blue.svg" alt="Ilustração de uma pessoa programando" />
                 </figure>
             </section>
 
