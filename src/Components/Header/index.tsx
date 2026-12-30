@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import styles from './Header.module.scss'
 import { useState } from 'react';
+import { FiMenu } from 'react-icons/fi';
 
 
 function Header() {
@@ -34,9 +35,7 @@ const toggleMenu = () => {
               aria-label={showMenu ? 'Fechar menu' : 'Abrir menu'}
               aria-expanded={showMenu}
             >
-               <span className={styles.linha}></span>
-                <span className={styles.linha}></span>
-                <span className={styles.linha}></span>
+              <FiMenu size={32} aria-hidden='true' />
             </button>
         </header>
     )
