@@ -42,6 +42,10 @@ A fonte é a [Inter](https://fonts.google.com/specimen/Inter), do Google Fonts.
 
 Todas as páginas ficam dentro da `PageBase` (Header, Container e Footer) como rotas aninhadas. A lista está em [src/routes.tsx](src/routes.tsx).
 
+## Validação do formulário
+
+O formulário de contato usa o [React Hook Form](https://react-hook-form.com/) com validação em [Yup](https://github.com/jquense/yup). Os dois campos são obrigatórios, e um campo preenchido só com espaços é recusado. As regras estão no esquema em [src/Pages/Contatos/index.tsx](src/Pages/Contatos/index.tsx).
+
 ## Como executar
 
 É preciso ter o [Node.js](https://nodejs.org/) 20 ou mais novo.
