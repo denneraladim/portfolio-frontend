@@ -14,6 +14,7 @@ Cada item leva à documentação oficial.
 - [TypeScript](https://www.typescriptlang.org/docs/)
 - [Vite 6](https://vite.dev/)
 - [React Router DOM 7](https://reactrouter.com/)
+- [Axios](https://axios-http.com/ptbr/docs/intro) (requisição à API)
 - [React Hook Form](https://react-hook-form.com/) (formulário de contato), com [Yup](https://github.com/jquense/yup) na validação
 - [Sass](https://sass-lang.com/documentation/) (CSS Modules)
 - [React Icons](https://react-icons.github.io/react-icons/)
