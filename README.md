@@ -66,7 +66,7 @@ Para buscar os projetos da [portfolio-api](https://github.com/denneraladim/portf
 VITE_API_URL=http://localhost:3000
 ```
 
-Sem essa variável, ou se a API não responder, a página usa a lista local.
+Os projetos vêm só da API. Sem essa variável, ou se a API não responder, a página mostra um aviso de erro.
 
 A aplicação abre em http://localhost:5173/.
 
@@ -93,7 +93,7 @@ npm test -- --run   # roda uma vez só
 | --- | --- |
 | [Contatos.test.tsx](src/Pages/Contatos/Contatos.test.tsx) | O link do WhatsApp montado com o nome e a mensagem, e o bloqueio de envio com os campos vazios ou só com espaços, com os avisos na tela |
 | [Header.test.tsx](src/Components/Header/Header.test.tsx) | Os links do menu, e o menu abrindo no botão e fechando ao clicar em um link |
-| [Projetos.test.tsx](src/Pages/Projetos/Projetos.test.tsx) | Os projetos vindos da API, e a lista local quando ela falha |
+| [Projetos.test.tsx](src/Pages/Projetos/Projetos.test.tsx) | Os projetos vindos da API, e o aviso quando ela falha |
 | [Card.test.tsx](src/Components/Card/Card.test.tsx) | Os links e a imagem, em projetos com e sem back-end |
 
 Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test.tsx`. A configuração está em [vite.config.ts](vite.config.ts) e em [src/test/setup.ts](src/test/setup.ts).
@@ -104,7 +104,7 @@ Cada arquivo de teste fica ao lado do componente, com o nome terminado em `.test
 src/
 ├── Components/   componentes reutilizáveis (Header, Footer, Container e Card)
 ├── Pages/        uma pasta por página, mais o PageBase (layout comum)
-├── data/         lista dos projetos exibidos nos cards
+├── data/         tipo dos projetos e número do WhatsApp
 ├── styles/       cores em _colors.scss
 ├── test/         configuração dos testes
 ├── App.tsx       componente raiz
@@ -115,7 +115,7 @@ src/
 
 ## Como adicionar um projeto
 
-Os projetos vêm da portfolio-api; a lista local é a reserva, então inclua o item nos dois lugares. Aqui, inclua um item em [src/data/projetos.ts](src/data/projetos.ts) com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
+Os projetos vêm da [portfolio-api](https://github.com/denneraladim/portfolio-api), então cadastre o item lá, com `id`, `titulo`, `descricao`, `url` (site publicado) e `url_github` (código). O card é criado automaticamente.
 
 Dois campos são opcionais:
 

@@ -27,13 +27,13 @@ describe('Projetos', () => {
         expect(getFalso).toHaveBeenCalledWith('https://api.exemplo.com/projects', expect.anything())
     })
 
-    it('mantém a lista local quando a API falha', async () => {
+    it('mostra um aviso quando a API falha', async () => {
         vi.stubEnv('VITE_API_URL', 'https://api.exemplo.com')
         const getFalso = vi.spyOn(axios, 'get').mockRejectedValue(new Error('sem conexão'))
 
         render(<Projetos />)
 
-        await vi.waitFor(() => expect(getFalso).toHaveBeenCalled())
-        expect(screen.getByRole('heading', { name: 'Agência Turismo' })).toBeInTheDocument()
+        expect(await screen.findByRole('alert')).toHaveTextContent('Não foi possível carregar os projetos.')
+        expect(getFalso).toHaveBeenCalled()
     })
 })
