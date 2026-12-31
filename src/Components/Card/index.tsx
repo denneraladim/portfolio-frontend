@@ -3,9 +3,9 @@ import type { Projeto } from '../../data/projetos'
 import styles from './Card.module.scss'
 
 
-type CardProps = Omit<Projeto, 'id'>;
+type CardProps = Omit<Projeto, 'id'> & { mostrarDica?: boolean };
 
-function Card({ titulo, descricao, url, url_github, url_github_backend, imagem }: CardProps){
+function Card({ titulo, descricao, url, url_github, url_github_backend, imagem, mostrarDica }: CardProps){
     return (
         <article className={styles.card}>
             {imagem ? (
@@ -33,7 +33,9 @@ function Card({ titulo, descricao, url, url_github, url_github_backend, imagem }
                         </a>
                     )}
                 </div>
-                <p className={styles.dica}><span aria-hidden='true'>💻</span> O código é melhor visualizado no computador.</p>
+                {mostrarDica && (
+                    <p className={styles.dica}><span aria-hidden='true'>💻</span> O código é melhor visualizado no computador.</p>
+                )}
             </div>
         </article>
     )

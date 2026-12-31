@@ -40,9 +40,9 @@ function Projetos() {
             {situacao === "carregando" && <p className={styles.aviso}>Carregando projetos...</p>}
             {situacao === "erro" && <p className={styles.aviso} role="alert">Não foi possível carregar os projetos.</p>}
             <ul className={styles.lista}>
-                {projetos.map(({ id, ...projeto }) => (
+                {projetos.map(({ id, ...projeto }, indice) => (
                     <li key={id}>
-                        <Card {...projeto} />
+                        <Card {...projeto} mostrarDica={indice === 0} />
                     </li>
                 ))}
             </ul>
