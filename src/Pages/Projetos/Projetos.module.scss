@@ -12,12 +12,6 @@
     }
 }
 
-.dica {
-    margin-top: 8px;
-    text-align: center;
-    font-size: 14px;
-}
-
 .aviso {
     margin-top: 24px;
     text-align: center;
@@ -40,10 +34,6 @@
 }
 
 @media (min-width: 481px) {
-    .dica {
-        display: none;
-    }
-
     .projetos h1 {
         font-size: 40px;
     }

@@ -37,7 +37,6 @@ function Projetos() {
     return (
         <section className={styles.projetos}>
             <h1>Meus Projetos</h1>
-            <p className={styles.dica}><span aria-hidden="true">💻</span> O código é melhor visualizado no computador.</p>
             {situacao === "carregando" && <p className={styles.aviso}>Carregando projetos...</p>}
             {situacao === "erro" && <p className={styles.aviso} role="alert">Não foi possível carregar os projetos.</p>}
             <ul className={styles.lista}>

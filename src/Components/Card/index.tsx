@@ -33,6 +33,7 @@ function Card({ titulo, descricao, url, url_github, url_github_backend, imagem }
                         </a>
                     )}
                 </div>
+                <p className={styles.dica}><span aria-hidden='true'>💻</span> O código é melhor visualizado no computador.</p>
             </div>
         </article>
     )
